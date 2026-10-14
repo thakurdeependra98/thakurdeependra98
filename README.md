@@ -57,7 +57,7 @@ I'm always open to discussing new opportunities, interesting projects, or just h
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/deependra-singh-5b9574244/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-543DE0?style=for-the-badge&logo=vercel&logoColor=white)](https://deependra-workfolio.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-543DE0?style=for-the-badge&logo=vercel&logoColor=white)](https://www.thakurdeependrasingh.me/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your-email@gmail.com)
 
 </div>
