@@ -21,7 +21,7 @@ I'm a passionate **Full-Stack Web Developer** with hands-on experience in buildi
 - 🔭 Always learning new technologies and best practices
 - 📍 Based in **Bhopal, India**
 
-[Portfolio](https://deependra-workfolio.vercel.app/) • [LinkedIn](https://www.linkedin.com/in/deependra-singh-5b9574244/)
+[Portfolio](https://wwww.thakurdeependrasingh.me/) • [LinkedIn](https://www.linkedin.com/in/deependra-singh-5b9574244/)
 
 ---
 
